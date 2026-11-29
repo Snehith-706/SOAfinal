@@ -459,8 +459,11 @@ The deployment will include:
 - Application monitoring and logging.
 
 ### Deployment URL
+http://ec2-3-14-69-120.us-east-2.compute.amazonaws.com:6006/swagger-ui/index.html
 
-**Coming Soon**
+###Github URL
+https://github.com/Snehith-706/SOAfinal.git
+
 
 The public deployment URL will be added after successful cloud deployment and verification.
 
